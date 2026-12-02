@@ -239,8 +239,8 @@
 120,12,TRUE,"2026-11-29",0,2,3,3,"Away","Tottenham Hotspur","Sunderland",19
 111,12,TRUE,"2026-11-29",2,2,4,5,"Home","Arsenal","Manchester City",1
 111,12,TRUE,"2026-11-29",2,2,4,5,"Away","Manchester City","Arsenal",15
-125,13,FALSE,"2026-12-01",NA,NA,2,2,"Home","Coventry City","Ipswich Town",7
-125,13,FALSE,"2026-12-01",NA,NA,2,2,"Away","Ipswich Town","Coventry City",12
+125,13,FALSE,"2026-12-01",2,0,2,2,"Home","Coventry City","Ipswich Town",7
+125,13,FALSE,"2026-12-01",2,0,2,2,"Away","Ipswich Town","Coventry City",12
 124,13,FALSE,"2026-12-02",NA,NA,2,4,"Home","Chelsea","Crystal Palace",6
 124,13,FALSE,"2026-12-02",NA,NA,2,4,"Away","Crystal Palace","Chelsea",8
 126,13,FALSE,"2026-12-02",NA,NA,3,2,"Home","Hull City","Nottingham Forest",11
