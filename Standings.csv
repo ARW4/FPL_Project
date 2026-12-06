@@ -1,21 +1,21 @@
 "Team","Played","Won","Drawn","Lost","Goals For","Goals Against","Goal Difference","Points","Position","Team ID","Abbreviation","Team Strength"
 "Arsenal",13,9,3,1,20,10,10,30,1,1,"ARS",5
-"Manchester City",13,8,2,3,26,16,10,26,2,15,"MCI",5
-"Liverpool",13,7,4,2,21,12,9,25,3,14,"LIV",4
-"Brighton & Hove Albion",13,7,2,4,26,10,16,23,4,5,"BHA",4
-"Bournemouth",13,6,4,3,20,15,5,22,5,NA,NA,NA
-"Brentford",13,5,6,2,25,12,13,21,6,4,"BRE",4
-"Leeds United",13,5,5,3,17,11,6,20,7,13,"LEE",3
-"Tottenham Hotspur",13,5,4,4,15,12,3,19,8,19,"TOT",3
-"Chelsea",13,6,1,6,24,24,0,19,9,6,"CHE",4
-"Newcastle United",13,5,4,4,18,19,-1,19,10,17,"NEW",3
-"Hull City",13,4,6,3,17,14,3,18,11,11,"HUL",2
-"Aston Villa",13,4,6,3,18,20,-2,18,12,2,"AVL",3
+"Manchester City",14,8,3,3,27,17,10,27,2,15,"MCI",5
+"Liverpool",14,7,4,3,21,15,6,25,3,14,"LIV",4
+"Brighton & Hove Albion",14,7,3,4,26,10,16,24,4,5,"BHA",4
+"Leeds United",14,6,5,3,19,12,7,23,5,13,"LEE",3
+"Brentford",14,5,7,2,26,13,13,22,6,4,"BRE",4
+"Chelsea",14,7,1,6,27,24,3,22,7,6,"CHE",4
+"Bournemouth",14,6,4,4,20,17,3,22,8,NA,NA,NA
+"Hull City",14,5,6,3,19,14,5,21,9,11,"HUL",2
+"Tottenham Hotspur",13,5,4,4,15,12,3,19,10,19,"TOT",3
+"Newcastle United",13,5,4,4,18,19,-1,19,11,17,"NEW",3
+"Aston Villa",14,4,7,3,21,23,-2,19,12,2,"AVL",3
 "Everton",13,4,5,4,14,17,-3,17,13,9,"EVE",3
-"Coventry City",13,5,0,8,15,24,-9,15,14,7,"COV",2
-"Nottingham Forest",13,3,4,6,13,18,-5,13,15,18,"NFO",3
+"Coventry City",14,5,0,9,16,27,-11,15,14,7,"COV",2
+"Nottingham Forest",14,3,5,6,13,18,-5,14,15,18,"NFO",3
 "Fulham",13,2,6,5,13,16,-3,12,16,10,"FUL",3
-"Ipswich Town",13,3,3,7,17,26,-9,12,17,12,"IPS",2
-"Sunderland",13,2,3,8,9,21,-12,9,18,20,"SUN",3
-"Manchester United",13,1,5,7,15,29,-14,8,19,16,"MUN",3
-"Crystal Palace",13,2,1,10,15,32,-17,7,20,8,"CRY",2
+"Ipswich Town",14,3,3,8,18,28,-10,12,17,12,"IPS",2
+"Manchester United",14,2,5,7,18,30,-12,11,18,16,"MUN",3
+"Sunderland",13,2,3,8,9,21,-12,9,19,20,"SUN",3
+"Crystal Palace",14,2,2,10,18,35,-17,8,20,8,"CRY",2
