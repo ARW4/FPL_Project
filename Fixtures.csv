@@ -273,12 +273,12 @@
 139,14,FALSE,"2026-12-05",0,0,4,2,"Away","Brighton & Hove Albion","Nottingham Forest",5
 133,14,FALSE,"2026-12-05",1,1,4,4,"Home","Brentford","Manchester City",4
 133,14,FALSE,"2026-12-05",1,1,4,4,"Away","Manchester City","Brentford",15
-135,14,FALSE,"2026-12-06",NA,NA,2,3,"Home","Everton","Fulham",9
-135,14,FALSE,"2026-12-06",NA,NA,2,3,"Away","Fulham","Everton",10
-138,14,FALSE,"2026-12-06",NA,NA,2,3,"Home","Newcastle United","Sunderland",17
-138,14,FALSE,"2026-12-06",NA,NA,2,3,"Away","Sunderland","Newcastle United",20
-140,14,FALSE,"2026-12-06",NA,NA,4,3,"Home","Tottenham Hotspur","Arsenal",19
-140,14,FALSE,"2026-12-06",NA,NA,4,3,"Away","Arsenal","Tottenham Hotspur",1
+135,14,FALSE,"2026-12-06",2,2,2,3,"Home","Everton","Fulham",9
+135,14,FALSE,"2026-12-06",2,2,2,3,"Away","Fulham","Everton",10
+138,14,FALSE,"2026-12-06",0,1,2,3,"Home","Newcastle United","Sunderland",17
+138,14,FALSE,"2026-12-06",0,1,2,3,"Away","Sunderland","Newcastle United",20
+140,14,FALSE,"2026-12-06",1,1,4,3,"Home","Tottenham Hotspur","Arsenal",19
+140,14,FALSE,"2026-12-06",1,1,4,3,"Away","Arsenal","Tottenham Hotspur",1
 145,15,FALSE,"2026-12-12",NA,NA,3,3,"Home","Fulham","Brentford",10
 145,15,FALSE,"2026-12-12",NA,NA,3,3,"Away","Brentford","Fulham",4
 147,15,FALSE,"2026-12-12",NA,NA,3,2,"Home","Ipswich Town","Newcastle United",12
