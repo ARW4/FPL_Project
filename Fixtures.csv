@@ -279,14 +279,14 @@
 138,14,TRUE,"2026-12-06",0,1,2,3,"Away","Sunderland","Newcastle United",20
 140,14,TRUE,"2026-12-06",1,1,4,3,"Home","Tottenham Hotspur","Arsenal",19
 140,14,TRUE,"2026-12-06",1,1,4,3,"Away","Arsenal","Tottenham Hotspur",1
-145,15,FALSE,"2026-12-12",NA,NA,3,3,"Home","Fulham","Brentford",10
-145,15,FALSE,"2026-12-12",NA,NA,3,3,"Away","Brentford","Fulham",4
-147,15,FALSE,"2026-12-12",NA,NA,3,2,"Home","Ipswich Town","Newcastle United",12
-147,15,FALSE,"2026-12-12",NA,NA,3,2,"Away","Newcastle United","Ipswich Town",17
-148,15,FALSE,"2026-12-12",NA,NA,3,4,"Home","Liverpool","Leeds United",14
-148,15,FALSE,"2026-12-12",NA,NA,3,4,"Away","Leeds United","Liverpool",13
-149,15,FALSE,"2026-12-12",NA,NA,4,5,"Home","Manchester City","Chelsea",15
-149,15,FALSE,"2026-12-12",NA,NA,4,5,"Away","Chelsea","Manchester City",6
+145,15,FALSE,"2026-12-12",0,2,3,3,"Home","Fulham","Brentford",10
+145,15,FALSE,"2026-12-12",0,2,3,3,"Away","Brentford","Fulham",4
+147,15,FALSE,"2026-12-12",0,3,3,2,"Home","Ipswich Town","Newcastle United",12
+147,15,FALSE,"2026-12-12",0,3,3,2,"Away","Newcastle United","Ipswich Town",17
+148,15,FALSE,"2026-12-12",0,0,3,4,"Home","Liverpool","Leeds United",14
+148,15,FALSE,"2026-12-12",0,0,3,4,"Away","Leeds United","Liverpool",13
+149,15,FALSE,"2026-12-12",3,3,4,5,"Home","Manchester City","Chelsea",15
+149,15,FALSE,"2026-12-12",3,3,4,5,"Away","Chelsea","Manchester City",6
 141,15,FALSE,"2026-12-13",NA,NA,3,5,"Home","Arsenal","AFC Bournemouth",1
 141,15,FALSE,"2026-12-13",NA,NA,3,5,"Away","AFC Bournemouth","Arsenal",3
 142,15,FALSE,"2026-12-13",NA,NA,3,4,"Home","Brighton & Hove Albion","Everton",5
