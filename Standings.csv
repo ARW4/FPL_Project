@@ -1,8 +1,8 @@
 "Team","Played","Won","Drawn","Lost","Goals For","Goals Against","Goal Difference","Points","Position","Team ID","Abbreviation","Team Strength"
-"Arsenal",15,10,4,1,25,12,13,34,1,1,"ARS",5
+"Arsenal",16,11,4,1,28,14,14,37,1,1,"ARS",5
 "Manchester City",16,9,4,3,32,21,11,31,2,15,"MCI",5
-"Liverpool",16,8,5,3,23,16,7,29,3,14,"LIV",4
-"Brighton & Hove Albion",15,8,3,4,28,11,17,27,4,5,"BHA",4
+"Brighton & Hove Albion",16,9,3,4,32,11,21,30,3,5,"BHA",4
+"Liverpool",16,8,5,3,23,16,7,29,4,14,"LIV",4
 "Leeds United",16,7,6,3,22,12,10,27,5,13,"LEE",4
 "Brentford",16,6,7,3,29,17,12,25,6,4,"BRE",4
 "Newcastle United",16,7,4,5,25,21,4,25,7,17,"NEW",3
@@ -11,11 +11,11 @@
 "Bournemouth",16,6,5,5,22,22,0,23,10,NA,NA,NA
 "Aston Villa",15,5,7,3,27,23,4,22,11,2,"AVL",3
 "Tottenham Hotspur",16,5,5,6,17,17,0,20,12,19,"TOT",3
-"Everton",15,4,6,5,17,21,-4,18,13,9,"EVE",3
-"Coventry City",16,5,1,10,17,34,-17,16,14,7,"COV",2
-"Nottingham Forest",15,3,6,6,15,20,-5,15,15,18,"NFO",3
-"Fulham",16,2,7,7,15,23,-8,13,16,10,"FUL",2
-"Sunderland",15,3,4,8,12,23,-11,13,17,20,"SUN",3
-"Ipswich Town",15,3,3,9,18,31,-13,12,18,12,"IPS",2
-"Manchester United",15,2,5,8,19,32,-13,11,19,16,"MUN",3
-"Crystal Palace",15,3,2,10,20,36,-16,11,20,8,"CRY",2
+"Nottingham Forest",16,4,6,6,17,21,-4,18,13,18,"NFO",3
+"Everton",16,4,6,6,18,23,-5,18,14,9,"EVE",3
+"Coventry City",16,5,1,10,17,34,-17,16,15,7,"COV",2
+"Sunderland",16,3,5,8,14,25,-11,14,16,20,"SUN",3
+"Fulham",16,2,7,7,15,23,-8,13,17,10,"FUL",2
+"Crystal Palace",16,3,3,10,22,38,-16,12,18,8,"CRY",2
+"Ipswich Town",16,3,3,10,18,35,-17,12,19,12,"IPS",2
+"Manchester United",16,2,5,9,21,35,-14,11,20,16,"MUN",3
